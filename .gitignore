@@ -14,3 +14,4 @@ node_modules/
 tests/selenium/log
 app/vite.config.local.js
 .stylelintcache
+
